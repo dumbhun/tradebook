@@ -1,0 +1,8 @@
+build/
+.vscode/
+*.o
+*.a
+.DS_Store
+trades.csv
+Testing/
+tradebook
